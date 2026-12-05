@@ -8,75 +8,99 @@
 
 
 
-<h2 align="center">⚡ TECH ARSENAL</h2>
+
+<!-- ================= TECH UNIVERSE ================= -->
+
+<h2 align="center">⚡ MY TECH UNIVERSE</h2>
 
 <p align="center">
-  <i>Technologies I use, explore and experiment with</i>
+  <i>Where code meets creativity and intelligence.</i>
 </p>
 
 <br/>
 
-<!-- PROGRAMMING LANGUAGES -->
-<h3 align="center">⌨️ PROGRAMMING LANGUAGES</h3>
+<!-- PROGRAMMING CORE -->
+
+<h3 align="center">⌨️ 01. PROGRAMMING CORE</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" height="65"/>
 </p>
 
 <br/>
 
-<!-- FRONTEND -->
-<h3 align="center">🎨 FRONTEND DEVELOPMENT</h3>
+<!-- FULL STACK -->
+
+<h3 align="center">🌐 02. FULL STACK ENGINEERING</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" height="60"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" height="60"/>
+</p>
+
+<p align="center">
+  <sub>FRONTEND • BACKEND • DATABASE • WEB ENGINEERING</sub>
 </p>
 
 <br/>
 
-<!-- BACKEND -->
-<h3 align="center">⚙️ BACKEND & DATABASE</h3>
+<!-- AI LAB -->
+
+<h3 align="center">🤖 03. ARTIFICIAL INTELLIGENCE LAB</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+  <b>AI ASSISTANTS & MODELS</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-101827?style=for-the-badge&logo=openai&logoColor=74AA9C"/>
+  <img src="https://img.shields.io/badge/Claude-101827?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
+  <img src="https://img.shields.io/badge/Gemini-101827?style=for-the-badge&logo=googlegemini&logoColor=8E75FF"/>
+  <img src="https://img.shields.io/badge/Google_AI_Studio-101827?style=for-the-badge&logo=google&logoColor=4285F4"/>
+</p>
+
+<p align="center">
+  <b>FRAMEWORKS & AI TECHNOLOGIES</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-101827?style=for-the-badge&logo=langchain&logoColor=1C9A73"/>
+  <img src="https://img.shields.io/badge/RAG-101827?style=for-the-badge&logo=databricks&logoColor=FF3621"/>
+  <img src="https://img.shields.io/badge/MCP-101827?style=for-the-badge&logo=anthropic&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/AI_Agents-101827?style=for-the-badge&logo=probot&logoColor=00D4FF"/>
+  <img src="https://img.shields.io/badge/LLMs-101827?style=for-the-badge&logo=openai&logoColor=FFFFFF"/>
 </p>
 
 <br/>
 
-<!-- AI ECOSYSTEM -->
-<h3 align="center">🤖 AI & LLM ECOSYSTEM</h3>
+<!-- DEVELOPER WORKSTATION -->
+
+<h3 align="center">🛠️ 04. DEVELOPER WORKSTATION</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-0D1117?style=for-the-badge&logo=openai&logoColor=74aa9c"/>
-  <img src="https://img.shields.io/badge/Claude-0D1117?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
-  <img src="https://img.shields.io/badge/Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75FF"/>
-  <img src="https://img.shields.io/badge/Google_AI_Studio-0D1117?style=for-the-badge&logo=google&logoColor=4285F4"/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,linux,docker&theme=dark" height="60"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=1C9A73"/>
-  <img src="https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logo=databricks&logoColor=FF3621"/>
-  <img src="https://img.shields.io/badge/MCP-0D1117?style=for-the-badge&logo=anthropic&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/n8n-101827?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
+  <img src="https://img.shields.io/badge/Google_Colab-101827?style=for-the-badge&logo=googlecolab&logoColor=F9AB00"/>
 </p>
 
 <br/>
 
-<!-- DEVELOPER TOOLS -->
-<h3 align="center">🛠️ DEVELOPER TOOLS</h3>
+<!-- FOOTER -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,linux,docker&theme=dark" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:25105A,100:00D4FF&height=3&section=header" width="75%"/>
 </p>
 
+<h3 align="center">⚡ LEARN. BUILD. EXPERIMENT. INNOVATE.</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71"/>
-  <img src="https://img.shields.io/badge/Google_Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00"/>
+  <i>Always exploring what's possible with technology.</i>
 </p>
-
-<br/>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:25105A,100:00D4FF&height=2&section=header&width=80%"/>
-  <br/>
-  <b>⚡ LEARN • BUILD • EXPERIMENT • INNOVATE</b>
+N • BUILD • EXPERIMENT • INNOVATE</b>
 </p>
