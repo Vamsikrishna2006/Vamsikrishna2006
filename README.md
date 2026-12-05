@@ -49,3 +49,19 @@
 </p>
 • INNOVATE</b>
 </p>
+
+
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vamsikrishna2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=BB86FC&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vamsikrishna2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Vamsikrishna2006&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=BB86FC&currStreakLabel=00D4FF" />
+
+</div>
