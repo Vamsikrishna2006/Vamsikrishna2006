@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════════════════════════ -->
 
-<!--                 VAMSI.OS                      -->
+<!--                 VAMSI KRISHNA                     -->
 
 <!--          DEVELOPER COMMAND CENTER             -->
 
