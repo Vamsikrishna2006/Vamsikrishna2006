@@ -80,3 +80,22 @@
   />
 </p>
 
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:00D4FF&height=120&section=footer"
+    width="100%"
+  />
+</p>
+
+<h3 align="center">⚡ BUILDING. LEARNING. EVOLVING.</h3>
+
+<p align="center">
+  <i>"Turning ideas into intelligent solutions."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vamsikrishna2006&style=flat-square&color=00D4FF" />
+</p>
+
+
