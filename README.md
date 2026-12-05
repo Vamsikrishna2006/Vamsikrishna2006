@@ -67,3 +67,16 @@
     width="70%"
   />
 </p>
+
+
+
+<h2 align="center">🐍 CONTRIBUTION ACTIVITY</h2>
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Vamsikrishna2006/Vamsikrishna2006/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
